@@ -1,3 +1,8 @@
-leads.json
-__pycache__/
+# Secrets and local runtime data -- never commit these
 .env
+config.json
+leads.json
+leads.json.tmp
+leads.json.corrupt-*
+__pycache__/
+*.pyc
